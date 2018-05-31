@@ -71,10 +71,10 @@
 * [Path.Filename(path)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Path.js)
 
 ***
-<a name="QueryString">
+<a name="QueryString"></a>
 * [QS|QueryString.Decode(qs, [sep, eq, options])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/QueryString.js)
 * [QS|QueryString.Encode(obj, [sep, eq, name])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/QueryString.js)
 * [QS|QueryString.Parse(qs, [sep, eq, options])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/QueryString.js)
 * [QS|QueryString.Stringify(obj, [sep, eq, name])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/QueryString.js)
-</a>
+
 
