@@ -1,21 +1,20 @@
 
-* [Clone(obj)](https://github.com/ttsdesign/org.tts/blob/master/src/lodash.js)
-* [IsArray(obj)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lang/IsArray.js)
-* [IsDefined(obj)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lang/IsDefined.js)
-* [IsEqual(obj1, obj2)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lodash.js)
-* [IsFunction(obj)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lang/IsFunction.js)
-* [IsType(obj, type)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lang/IsType.js)
-* [noop()](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lang/noop.js)
-* [Type(obj)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lang/Type.js)
+* [Clone(obj)](https://github.com/ttsdesign/org.tts/blob/master/src/lodashImports.js)
+* [IsArray(obj)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/IsArray.js)
+* [IsDefined(obj)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/IsDefined.js)
+* [IsEqual(obj1, obj2)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lodashImports.js)
+* [IsFunction(obj)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/IsFunction.js)
+* [IsType(obj, type)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/IsType.js)
+* [noop()](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/noop.js)
+* [Type(obj)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Type.js)
 
 ***
 
-* [Array.Difference(a, b)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lodash.js)
-* [Array.DifferenceBoth(a, b)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lodash.js)
+* [Array.Difference(a, b)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lodashImports.js)
+* [Array.DifferenceBoth(a, b)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lodashImports.js)
 * [Array.from(v)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Array/from.js)
-* [Array.Intersection()](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lodash.js)
-* [Array.Union()](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lodash.js)
-* [Array.prototype.Contains(s)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Array/Contains.js)
+* [Array.Intersection()](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lodashImports.js)
+* [Array.Union()](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lodashImports.js)
 * [Array.prototype.Difference(s)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Array/Difference.js)
 * [Array.prototype.Intersection(s)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Array/Intersection.js)
 * [Array.prototype.RemoveElement(e [,...])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Array/RemoveElement.js)
@@ -52,30 +51,30 @@
 
 ***
 
-* [Date.SECOND, Date.MINUTE, Date.HOUR, Date.Day](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lang/Date/Constants.js)
-* [Date.Range](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lang/Date/Range.js)
-* [Date.Span](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lang/Date/Span.js)
+* [Date.SECOND, Date.MINUTE, Date.HOUR, Date.Day](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Date/Constants.js)
+* [Date.Range](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Date/Range.js)
+* [Date.Span](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Date/Span.js)
 
 ***
 
-* [GetContext()](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Platform/GetContext.js)
-* [LOG()](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Platform/Logger.js)
+* [GetContext()](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/GetContext.js)
+* [LOG()](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Logger.js)
   * (obj1 [, obj2, ..., objN])
   * (msg [, subst1, ..., substN])
-* [LOGGER](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Platform/Logger.js)
+* [LOGGER](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Logger.js)
 
 ***
 
-* [Path.Directory(path)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Fs/Path.js)
-* [Path.Extension(path)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Fs/Path.js)
-* [Path.File(path)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Fs/Path.js)
-* [Path.Filename(path)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Fs/Path.js)
+* [Path.Directory(path)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Path.js)
+* [Path.Extension(path)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Path.js)
+* [Path.File(path)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Path.js)
+* [Path.Filename(path)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Path.js)
 
 ***
 <a name="QueryString">
-* [QS|QueryString.Decode(qs, [sep, eq, options])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Net/QueryString.js)
-* [QS|QueryString.Encode(obj, [sep, eq, name])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Net/QueryString.js)
-* [QS|QueryString.Parse(qs, [sep, eq, options])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Net/QueryString.js)
-* [QS|QueryString.Stringify(obj, [sep, eq, name])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/Net/QueryString.js)
+* [QS|QueryString.Decode(qs, [sep, eq, options])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/QueryString.js)
+* [QS|QueryString.Encode(obj, [sep, eq, name])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/QueryString.js)
+* [QS|QueryString.Parse(qs, [sep, eq, options])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/QueryString.js)
+* [QS|QueryString.Stringify(obj, [sep, eq, name])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/QueryString.js)
 </a>
 
