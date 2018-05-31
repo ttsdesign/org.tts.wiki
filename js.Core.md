@@ -1,5 +1,5 @@
 
-* [Clone(obj)](https://github.com/ttsdesign/org.tts/blob/master/src/lodashImports.js)
+* [Clone(obj)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lodashImports.js)
 * [IsArray(obj)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/IsArray.js)
 * [IsDefined(obj)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/IsDefined.js)
 * [IsEqual(obj1, obj2)](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/lodashImports.js)
