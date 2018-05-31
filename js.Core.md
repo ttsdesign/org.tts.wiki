@@ -78,3 +78,4 @@
 * [QS|QueryString.Stringify(obj, [sep, eq, name])](https://github.com/ttsdesign/org.tts/blob/master/js/Core/src/QueryString.js)
 
 
+`QueryString.Stringify(obj, [sep, eq, name])`
